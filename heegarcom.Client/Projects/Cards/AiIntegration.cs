@@ -7,7 +7,7 @@ public sealed class AiIntegration : IProjectSource
     public ProjectItem Card => new()
     {
         Title = "AI Integration",
-        Summary = "Decreased visit documentation time by 75% using agentic AI workflows.  ",
+        Summary = "Decreased visit documentation time by ~60% using agentic AI workflows.",
         Tags = new[] { "AI", "C# / .NET", "Healthcare", "Automation" },
         Kind = "Case Study",
         Problem = "Leverage AI into medical documentation workflows to improve documentation clarity and speed.",
