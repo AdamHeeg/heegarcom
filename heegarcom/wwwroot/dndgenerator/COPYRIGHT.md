@@ -1,3 +1,7 @@
+This D&D Character Generator is developed by Adam Heeg (https://heegar.com). It is based on the original 5e generator by Levi Blodgett (https://leviblodgett.com), licensed under the Apache License, Version 2.0 below. Adam Heeg modified the source files in 2026.
+
+---
+
 Apache License
 
 Version 2.0, January 2004

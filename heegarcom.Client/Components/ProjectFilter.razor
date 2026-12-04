@@ -1,7 +1,17 @@
 @rendermode InteractiveWebAssembly
 
 <div class="mx-auto max-w-4xl px-6 pb-24">
-    <div class="flex flex-wrap gap-2">
+    @* Type filter (Case Study / Demo / Article): the primary filter, styled as one segmented bar. *@
+    <div class="inline-flex flex-wrap gap-1 rounded-lg border border-line p-1">
+        <button @onclick="@(() => SelectKind(null))" class="@KindClass(null)">All</button>
+        @foreach (var kind in AllKinds)
+        {
+            <button @onclick="@(() => SelectKind(kind))" class="@KindClass(kind)">@Plural(kind)</button>
+        }
+    </div>
+
+    @* Tag filter: lists only the tags used by the cards of the selected type. *@
+    <div class="mt-4 flex flex-wrap gap-2">
         <button @onclick="@(() => Select(null))" class="@TagClass(null)">All</button>
         @foreach (var tag in AllTags)
         {
@@ -18,17 +28,42 @@
 </div>
 
 @code {
+    private string? selectedKind;
     private string? selectedTag;
 
     private void Select(string? tag) => selectedTag = tag;
 
+    // A new type can hide the selected tag, so changing the type starts the tags over at All.
+    private void SelectKind(string? kind)
+    {
+        selectedKind = kind;
+        selectedTag = null;
+    }
+
     private IReadOnlyList<ProjectItem> Items => ProjectCatalog.All;
 
+    private IEnumerable<ProjectItem> KindFiltered =>
+        selectedKind is null ? Items : Items.Where(p => p.Kind == selectedKind);
+
     private IEnumerable<ProjectItem> Filtered =>
-        selectedTag is null ? Items : Items.Where(p => p.Tags.Contains(selectedTag));
+        selectedTag is null ? KindFiltered : KindFiltered.Where(p => p.Tags.Contains(selectedTag));
+
+    // In card order, so the bar follows the page (Case Study, Demo, Article today).
+    private IEnumerable<string> AllKinds =>
+        Items.Select(p => p.Kind).Distinct();
 
     private IEnumerable<string> AllTags =>
-        Items.SelectMany(p => p.Tags).Distinct().OrderBy(t => t);
+        KindFiltered.SelectMany(p => p.Tags).Distinct().OrderBy(t => t);
+
+    // "Case Study" -> "Case Studies", "Demo" -> "Demos".
+    private static string Plural(string kind) =>
+        kind.EndsWith("y") ? kind[..^1] + "ies" : kind + "s";
+
+    private string KindClass(string? kind) =>
+        (selectedKind == kind
+            ? "bg-orange text-white "
+            : "text-ink hover:text-orange ")
+        + "rounded-md px-4 py-1.5 text-sm font-semibold transition-colors";
 
     private string TagClass(string? tag) =>
         (selectedTag == tag
