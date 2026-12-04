@@ -1,0 +1,38 @@
+{
+  "School of Abjuration": [
+    "Arcane Ward: Casting an abjuration spell creates a ward that absorbs damage."
+  ],
+  "School of Conjuration": [
+    "Minor Conjuration: Conjure a small nonmagical object in your hand or on the ground."
+  ],
+  "School of Divination": [
+    "Portent: Roll two d20s after a long rest and replace attack/save/check rolls with those foretelling rolls."
+  ],
+  "School of Enchantment": [
+    "Hypnotic Gaze: Charm and incapacitate a nearby creature that fails a Wisdom save."
+  ],
+  "School of Evocation": [
+    "Sculpt Spells: Protect allies from your evocation area spells."
+  ],
+  "School of Illusion": [
+    "Improved Minor Illusion: Learn Minor Illusion (if needed) and create sound and image together."
+  ],
+  "School of Necromancy": [
+    "Grim Harvest: Once per turn, killing with a spell restores hit points."
+  ],
+  "School of Transmutation": [
+    "Minor Alchemy: Temporarily transform one nonmagical material into another."
+  ],
+  "Order of Scribes": [
+    "Wizardly Quill: Magically create a quill for swift, flexible spellbook writing.",
+    "Awakened Spellbook: Your spellbook gains arcane awareness and lets you adapt spell damage types in specific ways."
+  ],
+  "War Magic": [
+    "Arcane Deflection: React to gain +2 AC or +4 to a saving throw after a failed roll.",
+    "Tactical Wit: Add your Intelligence modifier to initiative."
+  ],
+  "Bladesinger": [
+    "Training in War and Song: Gain light armor proficiency, one one-handed melee weapon proficiency, and Performance proficiency.",
+    "Bladesong: As a bonus action, activate Bladesong for boosts to AC, speed, Acrobatics, and concentration saves."
+  ]
+}

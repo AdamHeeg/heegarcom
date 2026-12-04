@@ -1,0 +1,163 @@
+[
+  {
+    "weaponName": "Battleaxe",
+    "inventoryName": "Battleaxe",
+    "damageDie": "1d8",
+    "damageType": "S",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Flail",
+    "inventoryName": "Flail",
+    "damageDie": "1d8",
+    "damageType": "B",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Glaive",
+    "inventoryName": "Glaive",
+    "damageDie": "1d10",
+    "damageType": "S",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Greataxe",
+    "inventoryName": "Greataxe",
+    "damageDie": "1d12",
+    "damageType": "S",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Greatsword",
+    "inventoryName": "Greatsword",
+    "damageDie": "2d6",
+    "damageType": "S",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Halberd",
+    "inventoryName": "Halberd",
+    "damageDie": "1d10",
+    "damageType": "P",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Lance",
+    "inventoryName": "Lance",
+    "damageDie": "1d10",
+    "damageType": "P",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Longsword",
+    "inventoryName": "Longsword",
+    "damageDie": "1d8",
+    "damageType": "S",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Maul",
+    "inventoryName": "Maul",
+    "damageDie": "2d6",
+    "damageType": "B",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Morningstar",
+    "inventoryName": "Morningstar",
+    "damageDie": "1d8",
+    "damageType": "P",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Pike",
+    "inventoryName": "Pike",
+    "damageDie": "1d10",
+    "damageType": "P",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Rapier",
+    "inventoryName": "Rapier",
+    "damageDie": "1d8",
+    "damageType": "P",
+    "modifierType": "finesse"
+  },
+  {
+    "weaponName": "Scimitar",
+    "inventoryName": "Scimitar",
+    "damageDie": "1d6",
+    "damageType": "S",
+    "modifierType": "finesse"
+  },
+  {
+    "weaponName": "Shortsword",
+    "inventoryName": "Shortsword",
+    "damageDie": "1d6",
+    "damageType": "S",
+    "modifierType": "finesse"
+  },
+  {
+    "weaponName": "Trident",
+    "inventoryName": "Trident",
+    "damageDie": "1d6",
+    "damageType": "P",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "War Pick",
+    "inventoryName": "War Pick",
+    "damageDie": "1d8",
+    "damageType": "P",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Warhammer",
+    "inventoryName": "Warhammer",
+    "damageDie": "1d8",
+    "damageType": "B",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Whip",
+    "inventoryName": "Whip",
+    "damageDie": "1d4",
+    "damageType": "S",
+    "modifierType": "finesse"
+  },
+  {
+    "weaponName": "Blowgun",
+    "inventoryName": "Blowgun w/ 50 needles",
+    "damageDie": "1",
+    "damageType": "P",
+    "modifierType": "dex"
+  },
+  {
+    "weaponName": "Hand CB",
+    "inventoryName": "Hand crossbow w/ quiver of 20 bolts",
+    "damageDie": "1d6",
+    "damageType": "P",
+    "modifierType": "dex"
+  },
+  {
+    "weaponName": "Heavy CB",
+    "inventoryName": "Heavy crossbow w/ quiver of 20 bolts",
+    "damageDie": "1d10",
+    "damageType": "P",
+    "modifierType": "dex"
+  },
+  {
+    "weaponName": "Longbow",
+    "inventoryName": "Longbow w/ quiver of 20 arrows",
+    "damageDie": "1d10",
+    "damageType": "P",
+    "modifierType": "dex"
+  },
+  {
+    "weaponName": "Net",
+    "inventoryName": "Net",
+    "damageDie": "",
+    "damageType": "",
+    "modifierType": "finesse"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "Barbarian": {
+    "hitDie": 12,
+    "subclassUnlockLevel": 3
+  },
+  "Bard": {
+    "hitDie": 8,
+    "subclassUnlockLevel": 3
+  },
+  "Cleric": {
+    "hitDie": 8,
+    "subclassUnlockLevel": 3
+  },
+  "Druid": {
+    "hitDie": 8,
+    "subclassUnlockLevel": 3
+  },
+  "Fighter": {
+    "hitDie": 10,
+    "subclassUnlockLevel": 3
+  },
+  "Monk": {
+    "hitDie": 8,
+    "subclassUnlockLevel": 3
+  },
+  "Paladin": {
+    "hitDie": 10,
+    "subclassUnlockLevel": 3
+  },
+  "Ranger": {
+    "hitDie": 10,
+    "subclassUnlockLevel": 3
+  },
+  "Rogue": {
+    "hitDie": 8,
+    "subclassUnlockLevel": 3
+  },
+  "Sorcerer": {
+    "hitDie": 6,
+    "subclassUnlockLevel": 3
+  },
+  "Warlock": {
+    "hitDie": 8,
+    "subclassUnlockLevel": 3
+  },
+  "Wizard": {
+    "hitDie": 6,
+    "subclassUnlockLevel": 3
+  }
+}

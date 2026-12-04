@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /api/
+Disallow: /docs/
+
+Sitemap: https://heegar.com/sitemap.xml

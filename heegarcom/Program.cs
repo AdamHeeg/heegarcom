@@ -48,6 +48,9 @@ builder.Services.AddSingleton<CmsProviderService>();
 // OIG LEIE exclusion check. Singleton so the imported list and its refresh state persist across requests.
 builder.Services.AddSingleton<ExclusionService>();
 
+// Emails new DebtHelper form submissions to Adam (SMTP settings from the "Smtp" config section).
+builder.Services.AddSingleton<SubmissionNotifier>();
+
 var app = builder.Build();
 
 app.UseForwardedHeaders();
@@ -294,6 +297,13 @@ app.MapGet("/DebtHelper", () => Results.Redirect("/DebtHelper/index.html"));
 app.MapGet("/MarahMutual", () => Results.Redirect("/MarahMutual/index.html"));
 app.MapGet("/UBD", () => Results.Redirect("/UBD/index.html"));
 
+// D&D character generator (static site in wwwroot/dndgenerator) — several short aliases all land on it.
+app.MapGet("/dndgenerator", () => Results.Redirect("/dndgenerator/index.html"));
+app.MapGet("/character", () => Results.Redirect("/dndgenerator/index.html"));
+app.MapGet("/characters", () => Results.Redirect("/dndgenerator/index.html"));
+app.MapGet("/characterbuilder", () => Results.Redirect("/dndgenerator/index.html"));
+app.MapGet("/cb", () => Results.Redirect("/dndgenerator/index.html"));
+
 // Private, unlinked business docs (pricing sheet, services agreement). Files live in PrivateDocs/
 // (outside wwwroot, so MapStaticAssets never serves them). Access is gated by a shared key; a wrong
 // or missing key returns 404 so the routes look like they don't exist. Obscurity, not authentication.
@@ -324,7 +334,7 @@ app.MapGet("/api/docs/line-items", (string? key, HttpContext ctx) =>
 });
 
 // Store an attorney's client referral (from refer-a-client.html).
-app.MapPost("/api/referrals", (ReferralSubmission s, HttpContext ctx, IWebHostEnvironment env) =>
+app.MapPost("/api/referrals", async (ReferralSubmission s, HttpContext ctx, IWebHostEnvironment env, SubmissionNotifier notifier) =>
 {
     // Bot filters: silently accept-and-discard honeypot hits and near-instant submits, so a bot
     // can't tell it was blocked. Referral form has many fields, so a real fill takes well over 3s.
@@ -375,11 +385,13 @@ app.MapPost("/api/referrals", (ReferralSubmission s, HttpContext ctx, IWebHostEn
     cmd.Parameters.AddWithValue("$utmCampaign", s.UtmCampaign ?? "");
     cmd.ExecuteNonQuery();
 
+    await notifier.NotifyReferralAsync(s, leadId, ctx.Request.Headers.Referer.ToString());
+
     return Results.Ok(new { ok = true, leadId });
 }).DisableAntiforgery().RequireRateLimiting("form-submit");
 
 // Store a firm's referral-partner request (from become-a-partner.html).
-app.MapPost("/api/partners", (PartnerSubmission s, HttpContext ctx, IWebHostEnvironment env) =>
+app.MapPost("/api/partners", async (PartnerSubmission s, HttpContext ctx, IWebHostEnvironment env, SubmissionNotifier notifier) =>
 {
     // Bot filters: silently accept-and-discard honeypot hits and near-instant submits.
     if (!string.IsNullOrWhiteSpace(s.Website) || (s.ElapsedMs is long ms && ms < 2000))
@@ -425,7 +437,21 @@ app.MapPost("/api/partners", (PartnerSubmission s, HttpContext ctx, IWebHostEnvi
     cmd.Parameters.AddWithValue("$utmCampaign", s.UtmCampaign ?? "");
     cmd.ExecuteNonQuery();
 
+    await notifier.NotifyPartnerAsync(s, leadId, ctx.Request.Headers.Referer.ToString());
+
     return Results.Ok(new { ok = true, leadId });
+}).DisableAntiforgery().RequireRateLimiting("form-submit");
+
+// Contact forms on the UBD pages and MarahMutual. Not stored: the email to Adam is the only record.
+app.MapPost("/api/contact", async (ContactSubmission s, HttpContext ctx, SubmissionNotifier notifier) =>
+{
+    // Bot filters: silently accept-and-discard honeypot hits and near-instant submits.
+    if (!string.IsNullOrWhiteSpace(s.Website) || (s.ElapsedMs is long ms && ms < 2000))
+        return Results.Ok(new { ok = true });
+
+    await notifier.NotifyContactAsync(s, ctx.Request.Headers.Referer.ToString());
+
+    return Results.Ok(new { ok = true });
 }).DisableAntiforgery().RequireRateLimiting("form-submit");
 
 app.Run();
@@ -551,3 +577,9 @@ record PartnerSubmission(
     string? State, string? Volume, string[]? Interest, string? Notes, string? Timezone,
     string? Website, long? ElapsedMs,
     string? PartnerCode, string? UtmSource, string? UtmMedium, string? UtmCampaign);
+
+// Form is the label the page sends ("UBD contact", "MarahMutual contact"); Role and Interest are UBD-only.
+record ContactSubmission(
+    string? Form, string? Name, string? Email, string? Phone,
+    string? Role, string? Interest, string? Message,
+    string? Website, long? ElapsedMs);

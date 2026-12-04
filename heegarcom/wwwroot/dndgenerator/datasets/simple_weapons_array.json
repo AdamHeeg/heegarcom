@@ -1,0 +1,100 @@
+[
+  {
+    "weaponName": "Club",
+    "inventoryName": "Club",
+    "damageDie": "1d4",
+    "damageType": "B",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Dagger",
+    "inventoryName": "Dagger",
+    "damageDie": "1d4",
+    "damageType": "P",
+    "modifierType": "finesse"
+  },
+  {
+    "weaponName": "Greatclub",
+    "inventoryName": "Greatclub",
+    "damageDie": "1d8",
+    "damageType": "B",
+    "modifierType": "finesse"
+  },
+  {
+    "weaponName": "Handaxe",
+    "inventoryName": "Handaxe",
+    "damageDie": "1d6",
+    "damageType": "S",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Javelin",
+    "inventoryName": "5 Javelins",
+    "damageDie": "1d6",
+    "damageType": "P",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "L Hammer",
+    "inventoryName": "Light Hammer",
+    "damageDie": "1d4",
+    "damageType": "B",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Mace",
+    "inventoryName": "Mace",
+    "damageDie": "1d6",
+    "damageType": "B",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Quarterstaff",
+    "inventoryName": "Quarterstaff",
+    "damageDie": "1d6",
+    "damageType": "B",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Sickle",
+    "inventoryName": "Sickle",
+    "damageDie": "1d4",
+    "damageType": "S",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Spear",
+    "inventoryName": "Spear",
+    "damageDie": "1d6",
+    "damageType": "P",
+    "modifierType": "str"
+  },
+  {
+    "weaponName": "Light CB",
+    "inventoryName": "Light crossbow w/ quiver of 20 bolts",
+    "damageDie": "1d8",
+    "damageType": "P",
+    "modifierType": "dex"
+  },
+  {
+    "weaponName": "Dart",
+    "inventoryName": "Ten darts",
+    "damageDie": "1d4",
+    "damageType": "P",
+    "modifierType": "finesse"
+  },
+  {
+    "weaponName": "Shortbow",
+    "inventoryName": "Shortbow w/ quiver of 20 arrows",
+    "damageDie": "1d6",
+    "damageType": "P",
+    "modifierType": "dex"
+  },
+  {
+    "weaponName": "Sling",
+    "inventoryName": "Sling w/ bag of 20 rocks",
+    "damageDie": "1d4",
+    "damageType": "B",
+    "modifierType": "dex"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "Thief": [
+    "Fast Hands: Use Cunning Action for Sleight of Hand, thieves' tools, or Use an Object.",
+    "Second-Story Work: Climbing is faster and your running jump distance increases."
+  ],
+  "Assassin": [
+    "Bonus Proficiencies: Disguise kit and poisoner's kit.",
+    "Assassinate: Advantage against creatures that haven't acted; hits on surprised creatures are critical hits."
+  ],
+  "Arcane Trickster": [
+    "Spellcasting: Learn wizard spells (enchantment/illusion focus) using Intelligence.",
+    "Mage Hand Legerdemain: Your Mage Hand gains improved control for roguish utility."
+  ],
+  "Scout": [
+    "Skirmisher: When an enemy ends its turn near you, use your reaction to move up to half your speed without provoking from that creature.",
+    "Survivalist: Gain proficiency and expertise in Nature and Survival."
+  ],
+  "Swashbuckler": [
+    "Fancy Footwork: A creature you attack in melee can't make opportunity attacks against you for the rest of your turn.",
+    "Rakish Audacity: Add Charisma modifier to initiative and enable Sneak Attack in one-on-one melee when no allies are adjacent."
+  ]
+}

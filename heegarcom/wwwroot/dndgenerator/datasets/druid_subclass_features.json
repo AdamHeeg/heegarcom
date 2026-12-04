@@ -1,0 +1,18 @@
+{
+  "Circle of the Land": [
+    "Bonus Cantrip: You learn one additional druid cantrip.",
+    "Natural Recovery: During a short rest, recover expended spell slots (up to half your druid level, rounded up)."
+  ],
+  "Circle of the Moon": [
+    "Combat Wild Shape: Use Wild Shape as a bonus action and expend spell slots to heal while transformed.",
+    "Circle Forms: You can transform into beasts up to CR 1 (with normal wild shape movement limits)."
+  ],
+  "Circle of Wildfire": [
+    "Circle Spells: You always have Burning Hands and Cure Wounds prepared.",
+    "Summon Wildfire Spirit: Expend a use of Wild Shape to summon your wildfire spirit companion."
+  ],
+  "Circle of the Shepherd": [
+    "Speech of the Woods: You can speak with beasts and many fey, and they can understand you.",
+    "Spirit Totem: As a bonus action, summon a spirit aura (Bear, Hawk, or Unicorn) that grants support effects to allies."
+  ]
+}

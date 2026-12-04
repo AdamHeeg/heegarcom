@@ -209,8 +209,7 @@
             <textarea id="message" name="message" placeholder="Tell us a little about your situation."></textarea>
           </div>
 
-          <!-- Developer note (not rendered to visitors): front-end only for now. Wire this submit to a
-               backend/CRM (e.g., a /api/marah-contact endpoint) before going live; do not send PII via mailto. -->
+          <!-- Developer note (not rendered to visitors): submit POSTs to /api/contact (script below), which emails the submission to Adam. -->
           <div style="margin-top:16px;"><button type="submit" class="btn btn-primary">Send message</button></div>
         </form>
       </div>
@@ -255,12 +254,16 @@
       boxes.forEach(function (b) { b.addEventListener('change', update); });
     })();
 
-    // Contact form: client-side validation only for now (see developer note above).
+    // Contact form: validated here, then POSTed to /api/contact, which emails the submission to Adam
+    // (the server applies the same honeypot + minimum fill time bot filters).
     (function () {
       var form = document.getElementById('contactForm');
       var success = document.getElementById('success');
+      var submitBtn = form.querySelector('button[type="submit"]');
+      var loadedAt = Date.now();
       function fieldOf(el) { return el.closest('.field'); }
       function isEmail(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
+      function val(id) { return document.getElementById(id).value.trim(); }
 
       form.addEventListener('submit', function (e) {
         e.preventDefault();
@@ -280,10 +283,31 @@
           if (firstBad) firstBad.scrollIntoView({ behavior: 'smooth', block: 'center' });
           return;
         }
-        // TODO (developer): POST to a backend/CRM endpoint before going live.
-        form.style.display = 'none';
-        success.classList.add('show');
-        success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        var payload = {
+          form: 'MarahMutual contact',
+          name: val('name'), email: val('email'), phone: val('phone'), message: val('message'),
+          website: document.getElementById('website').value,
+          elapsedMs: Date.now() - loadedAt
+        };
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending…';
+
+        fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        })
+          .then(function (r) {
+            if (!r.ok) throw new Error('Request failed: ' + r.status);
+            form.style.display = 'none';
+            success.classList.add('show');
+            success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          })
+          .catch(function () {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Couldn’t send, please try again';
+          });
       });
 
       form.addEventListener('input', function (e) {

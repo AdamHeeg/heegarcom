@@ -1,0 +1,30 @@
+{
+  "Knowledge Domain": [
+    "Blessings of Knowledge: Learn two languages and gain proficiency in two from Arcana, History, Nature, or Religion; your proficiency is doubled for those skills.",
+    "Channel Divinity (Knowledge of the Ages): Gain proficiency in any skill or tool for 10 minutes."
+  ],
+  "Life Domain": [
+    "Bonus Proficiency: Heavy armor.",
+    "Disciple of Life: Healing spells restore extra HP equal to 2 + the spell's level."
+  ],
+  "Light Domain": [
+    "Bonus Cantrip: You learn the Light cantrip.",
+    "Warding Flare: Use your reaction to impose disadvantage on an attacker you can see."
+  ],
+  "Nature Domain": [
+    "Acolyte of Nature: Gain one druid cantrip and proficiency in one of Animal Handling, Nature, or Survival.",
+    "Bonus Proficiency: Heavy armor."
+  ],
+  "Tempest Domain": [
+    "Bonus Proficiencies: Martial weapons and heavy armor.",
+    "Wrath of the Storm: Use your reaction to deal lightning or thunder damage to a creature that hits you in melee."
+  ],
+  "Trickery Domain": [
+    "Blessing of the Trickster: Grant advantage on Stealth checks to a creature for 1 hour.",
+    "Domain Spells: Trickery domain spells are always prepared."
+  ],
+  "War Domain": [
+    "Bonus Proficiencies: Martial weapons and heavy armor.",
+    "War Priest: Make one weapon attack as a bonus action a number of times per long rest equal to your Wisdom modifier."
+  ]
+}

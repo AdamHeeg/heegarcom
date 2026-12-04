@@ -1,0 +1,22 @@
+{
+  "Draconic Bloodline": [
+    "Dragon Ancestor: Choose a draconic ancestry and its associated damage type.",
+    "Draconic Resilience: Base AC 13 + Dex modifier when not armored, and HP maximum increases by 1 per sorcerer level."
+  ],
+  "Wild Magic": [
+    "Wild Magic Surge: The DM can call for a surge roll after leveled sorcerer spells.",
+    "Tides of Chaos: Gain advantage on one roll; can be refreshed via Wild Magic Surge."
+  ],
+  "Shadow Magic": [
+    "Eyes of the Dark: Gain darkvision and learn the Darkness spell through your shadow origin.",
+    "Strength of the Grave: Chance to drop to 1 HP instead of 0 when reduced by damage."
+  ],
+  "Aberrant Mind": [
+    "Psionic Spells: You gain additional always-known spells tied to your aberrant origin.",
+    "Telepathic Speech: Form a telepathic link with a creature you can see within range."
+  ],
+  "Storm Sorcery": [
+    "Wind Speaker: You can speak, read, and write Primordial.",
+    "Tempestuous Magic: After casting a leveled spell, you can fly briefly without provoking opportunity attacks."
+  ]
+}

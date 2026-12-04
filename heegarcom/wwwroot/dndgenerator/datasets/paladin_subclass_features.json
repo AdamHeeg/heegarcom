@@ -1,0 +1,24 @@
+{
+  "Oath of Devotion": [
+    "Channel Divinity (Sacred Weapon): Add your Charisma modifier to attack rolls with one weapon for 1 minute.",
+    "Channel Divinity (Turn the Unholy): Fiends and undead make a Wisdom save or are turned."
+  ],
+  "Oath of the Ancients": [
+    "Channel Divinity (Nature's Wrath): Restrain a nearby creature with spectral vines.",
+    "Channel Divinity (Turn the Faithless): Turn fey and fiends."
+  ],
+  "Oath of Vengeance": [
+    "Channel Divinity (Abjure Enemy): Frighten and hinder a creature.",
+    "Channel Divinity (Vow of Enmity): Gain advantage on attack rolls against one creature for 1 minute."
+  ],
+  "Oath of Conquest": [
+    "Channel Divinity (Conquering Presence): Force nearby creatures to make Wisdom saves or become frightened.",
+    "Channel Divinity (Guided Strike): Add +10 to an attack roll after seeing the roll.",
+    "Oath Spells: Armor of Agathys and Command are always prepared."
+  ],
+  "Oath of Watchers": [
+    "Channel Divinity (Watcher's Will): You and nearby allies gain advantage on Intelligence, Wisdom, and Charisma saves for 1 minute.",
+    "Channel Divinity (Abjure the Extraplanar): Turn aberrations, celestials, elementals, fey, and fiends.",
+    "Oath Spells: Alarm and Detect Magic are always prepared."
+  ]
+}

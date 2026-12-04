@@ -1,0 +1,390 @@
+{
+  "Barbarian": {
+    "1": [
+      "Rage",
+      "Unarmored Defense"
+    ],
+    "2": [
+      "Reckless Attack",
+      "Danger Sense"
+    ],
+    "3": [
+      "Primal Path"
+    ],
+    "4": [
+      "Ability Score Improvement"
+    ],
+    "5": [
+      "Extra Attack",
+      "Fast Movement"
+    ],
+    "6": [
+      "Primal Path Feature"
+    ],
+    "7": [
+      "Feral Instinct"
+    ],
+    "8": [
+      "Ability Score Improvement"
+    ],
+    "9": [
+      "Brutal Critical (1 die)"
+    ]
+  },
+  "Bard": {
+    "1": [
+      "Spellcasting",
+      "Bardic Inspiration (d6)"
+    ],
+    "2": [
+      "Jack of All Trades",
+      "Song of Rest (d6)"
+    ],
+    "3": [
+      "Bard College",
+      "Expertise"
+    ],
+    "4": [
+      "Ability Score Improvement"
+    ],
+    "5": [
+      "Font of Inspiration"
+    ],
+    "6": [
+      "Countercharm",
+      "Bard College Feature"
+    ],
+    "7": [
+      "4th-level Spells"
+    ],
+    "8": [
+      "Ability Score Improvement"
+    ],
+    "9": [
+      "Song of Rest (d8)"
+    ]
+  },
+  "Cleric": {
+    "1": [
+      "Spellcasting",
+      "Divine Domain"
+    ],
+    "2": [
+      "Channel Divinity (1/rest)"
+    ],
+    "3": [
+      "2nd-level Spells"
+    ],
+    "4": [
+      "Ability Score Improvement"
+    ],
+    "5": [
+      "Destroy Undead (CR 1/2)"
+    ],
+    "6": [
+      "Channel Divinity (2/rest)",
+      "Divine Domain Feature"
+    ],
+    "7": [
+      "4th-level Spells"
+    ],
+    "8": [
+      "Ability Score Improvement",
+      "Divine Strike or Potent Spellcasting"
+    ],
+    "9": [
+      "5th-level Spells"
+    ]
+  },
+  "Druid": {
+    "1": [
+      "Druidic",
+      "Spellcasting"
+    ],
+    "2": [
+      "Wild Shape",
+      "Druid Circle"
+    ],
+    "3": [
+      "2nd-level Spells"
+    ],
+    "4": [
+      "Ability Score Improvement",
+      "Wild Shape Improvement"
+    ],
+    "5": [
+      "3rd-level Spells"
+    ],
+    "6": [
+      "Druid Circle Feature"
+    ],
+    "7": [
+      "4th-level Spells"
+    ],
+    "8": [
+      "Ability Score Improvement",
+      "Wild Shape Flight"
+    ],
+    "9": [
+      "5th-level Spells"
+    ]
+  },
+  "Fighter": {
+    "1": [
+      "Fighting Style",
+      "Second Wind"
+    ],
+    "2": [
+      "Action Surge (one use)"
+    ],
+    "3": [
+      "Martial Archetype"
+    ],
+    "4": [
+      "Ability Score Improvement"
+    ],
+    "5": [
+      "Extra Attack"
+    ],
+    "6": [
+      "Ability Score Improvement"
+    ],
+    "7": [
+      "Martial Archetype Feature"
+    ],
+    "8": [
+      "Ability Score Improvement"
+    ],
+    "9": [
+      "Indomitable (one use)"
+    ]
+  },
+  "Monk": {
+    "1": [
+      "Unarmored Defense",
+      "Martial Arts"
+    ],
+    "2": [
+      "Ki",
+      "Unarmored Movement"
+    ],
+    "3": [
+      "Monastic Tradition",
+      "Deflect Missiles"
+    ],
+    "4": [
+      "Ability Score Improvement",
+      "Slow Fall"
+    ],
+    "5": [
+      "Extra Attack",
+      "Stunning Strike"
+    ],
+    "6": [
+      "Ki-Empowered Strikes",
+      "Monastic Tradition Feature"
+    ],
+    "7": [
+      "Evasion",
+      "Stillness of Mind"
+    ],
+    "8": [
+      "Ability Score Improvement"
+    ],
+    "9": [
+      "Unarmored Movement Improvement"
+    ]
+  },
+  "Paladin": {
+    "1": [
+      "Divine Sense",
+      "Lay on Hands"
+    ],
+    "2": [
+      "Fighting Style",
+      "Spellcasting",
+      "Divine Smite"
+    ],
+    "3": [
+      "Divine Health",
+      "Sacred Oath"
+    ],
+    "4": [
+      "Ability Score Improvement"
+    ],
+    "5": [
+      "Extra Attack"
+    ],
+    "6": [
+      "Aura of Protection"
+    ],
+    "7": [
+      "Sacred Oath Feature"
+    ],
+    "8": [
+      "Ability Score Improvement"
+    ],
+    "9": [
+      "3rd-level Spells"
+    ]
+  },
+  "Ranger": {
+    "1": [
+      "Favored Enemy",
+      "Natural Explorer"
+    ],
+    "2": [
+      "Fighting Style",
+      "Spellcasting"
+    ],
+    "3": [
+      "Ranger Archetype",
+      "Primeval Awareness"
+    ],
+    "4": [
+      "Ability Score Improvement"
+    ],
+    "5": [
+      "Extra Attack"
+    ],
+    "6": [
+      "Favored Enemy Improvement",
+      "Natural Explorer Improvement"
+    ],
+    "7": [
+      "Ranger Archetype Feature"
+    ],
+    "8": [
+      "Ability Score Improvement",
+      "Land's Stride"
+    ],
+    "9": [
+      "3rd-level Spells"
+    ]
+  },
+  "Rogue": {
+    "1": [
+      "Expertise",
+      "Sneak Attack",
+      "Thieves' Cant"
+    ],
+    "2": [
+      "Cunning Action"
+    ],
+    "3": [
+      "Roguish Archetype",
+      "Sneak Attack (2d6)"
+    ],
+    "4": [
+      "Ability Score Improvement"
+    ],
+    "5": [
+      "Uncanny Dodge",
+      "Sneak Attack (3d6)"
+    ],
+    "6": [
+      "Expertise"
+    ],
+    "7": [
+      "Evasion",
+      "Sneak Attack (4d6)"
+    ],
+    "8": [
+      "Ability Score Improvement"
+    ],
+    "9": [
+      "Roguish Archetype Feature",
+      "Sneak Attack (5d6)"
+    ]
+  },
+  "Sorcerer": {
+    "1": [
+      "Spellcasting",
+      "Sorcerous Origin"
+    ],
+    "2": [
+      "Font of Magic"
+    ],
+    "3": [
+      "Metamagic"
+    ],
+    "4": [
+      "Ability Score Improvement"
+    ],
+    "5": [
+      "3rd-level Spells"
+    ],
+    "6": [
+      "Sorcerous Origin Feature"
+    ],
+    "7": [
+      "4th-level Spells"
+    ],
+    "8": [
+      "Ability Score Improvement"
+    ],
+    "9": [
+      "5th-level Spells"
+    ]
+  },
+  "Warlock": {
+    "1": [
+      "Otherworldly Patron",
+      "Pact Magic"
+    ],
+    "2": [
+      "Eldritch Invocations"
+    ],
+    "3": [
+      "Pact Boon"
+    ],
+    "4": [
+      "Ability Score Improvement"
+    ],
+    "5": [
+      "Pact Magic Slot Level 3"
+    ],
+    "6": [
+      "Otherworldly Patron Feature"
+    ],
+    "7": [
+      "Pact Magic Slot Level 4"
+    ],
+    "8": [
+      "Ability Score Improvement"
+    ],
+    "9": [
+      "Pact Magic Slot Level 5"
+    ]
+  },
+  "Wizard": {
+    "1": [
+      "Spellcasting",
+      "Arcane Recovery"
+    ],
+    "2": [
+      "Arcane Tradition"
+    ],
+    "3": [
+      "2nd-level Spells"
+    ],
+    "4": [
+      "Ability Score Improvement"
+    ],
+    "5": [
+      "3rd-level Spells"
+    ],
+    "6": [
+      "Arcane Tradition Feature"
+    ],
+    "7": [
+      "4th-level Spells"
+    ],
+    "8": [
+      "Ability Score Improvement"
+    ],
+    "9": [
+      "5th-level Spells"
+    ]
+  }
+}

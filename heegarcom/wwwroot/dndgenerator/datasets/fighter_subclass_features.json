@@ -1,0 +1,18 @@
+{
+  "Champion": [
+    "Improved Critical: Your weapon attacks score a critical hit on a roll of 19 or 20."
+  ],
+  "Battle Master": [
+    "Combat Superiority: You gain four superiority dice (d8) and three maneuvers.",
+    "Student of War: Gain proficiency with one type of artisan's tools."
+  ],
+  "Eldritch Knight": [
+    "Spellcasting: You learn wizard spells and use Intelligence as your spellcasting ability.",
+    "Weapon Bond: Bond with up to two weapons; you can summon a bonded weapon to your hand."
+  ],
+  "Cavalier": [
+    "Bonus Proficiency: Gain proficiency in one of Animal Handling, History, Insight, Performance, or Persuasion, or learn one language if already proficient in all.",
+    "Born to the Saddle: You have advantage on saves to avoid falling off your mount and can mount or dismount using only 5 feet of movement.",
+    "Unwavering Mark: When you hit a creature with a melee weapon attack, you can mark it to hinder attacks against your allies."
+  ]
+}

@@ -1,0 +1,79 @@
+@page "/writing/moving-data-between-live-databases"
+
+<PageTitle>Moving a Provider's Data Between Live Databases — Adam Heeg</PageTitle>
+<SeoMeta Title="Moving a Provider's Data Between Live Databases"
+         Description="The rules that make it safe to move one provider's patients and records between production healthcare databases, and where AI helps."
+         Path="/writing/moving-data-between-live-databases"
+         Type="article" />
+
+<section class="mx-auto max-w-3xl px-6 pt-20 pb-6 sm:pt-24">
+    <p class="text-sm font-medium uppercase tracking-widest text-orange">Article</p>
+    <h1 class="mt-4 text-4xl font-bold tracking-tight text-navy">Moving a Provider's Data Between Live Databases</h1>
+    <div class="mt-6 h-1 w-16 rounded-full bg-orange"></div>
+    <p class="mt-8 text-lg leading-relaxed text-muted">
+        Doctors change practices. When they do, their patients and records need to move with them, and
+        nothing else should. Both databases are in production, the records are audited and encrypted, and
+        a mistake is a patient-safety problem. Here are the rules that make that move routine.
+    </p>
+</section>
+
+<article class="mx-auto max-w-3xl px-6 pb-24">
+    <div class="space-y-4 text-lg leading-relaxed text-ink">
+        <h2 class="pt-6 text-2xl font-semibold text-navy">Go through the front door</h2>
+        <p>
+            The tempting shortcut is a pile of <code>INSERT ... SELECT</code> scripts. The safer path is to read
+            and write through the same data layer the application uses. That way encryption, hashing, and
+            business rules apply exactly as they do when a user saves a record, and the copied data is
+            indistinguishable from data entered by hand.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">One model, one mapping</h2>
+        <p>
+            Every kind of record gets its own small, typed mapping method from source to destination. Each one
+            does the same few things:
+        </p>
+        <ul class="list-disc space-y-2 pl-6 marker:text-orange">
+            <li>Clear the primary key so the destination assigns a new one. Keys never carry across databases.</li>
+            <li>Remap foreign keys, such as provider and site, to their destination equivalents.</li>
+            <li>Null out the columns that have no meaning in the new system.</li>
+            <li>Recompute any audit hash, so the destination's audit trail still verifies.</li>
+        </ul>
+        <p>
+            Small methods like these are easy to read, easy to review, and easy to step through in a debugger
+            when one record looks wrong.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">Parents before children</h2>
+        <p>
+            Records are saved in dependency order: the patient before the visit, the visit before its details.
+            When a child record needs its parent's new key, it gets it from the paired list of source and
+            destination records that were just saved, not from a guess or a lookup by name. If the pairing is
+            missing, the move stops instead of attaching data to the wrong patient.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">Verify before anyone relies on it</h2>
+        <p>
+            Every run happens against copies first. Afterward, counts are compared table by table and a sample
+            of records is checked field by field in the application itself. Only then does it run against
+            production.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">Where AI helps, and where it doesn't</h2>
+        <p>
+            Writing dozens of mapping methods is repetitive. That is a good job for an AI assistant, given a
+            clear pattern and one hand-written example. What AI does not do is decide what is correct. Every
+            mapping is reviewed by a person who knows the schema, and every rule above is written down so the
+            generated code has to follow it. AI supplies the speed and people supply the oversight.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">The result</h2>
+        <p>
+            A transfer that used to take a long weekend of careful manual work became a routine, repeatable
+            task, with the audit trail and encryption intact on the other side.
+        </p>
+    </div>
+
+    <p class="mt-12 text-sm">
+        <a href="/projects" class="font-semibold text-orange hover:underline">&larr; All projects and articles</a>
+    </p>
+</article>

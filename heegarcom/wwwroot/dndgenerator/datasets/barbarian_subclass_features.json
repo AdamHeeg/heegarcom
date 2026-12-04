@@ -1,0 +1,10 @@
+{
+  "Path of the Berserker": [
+    "Frenzy: While raging, you can make a single melee weapon attack as a bonus action on each of your turns after this one.",
+    "Mindless Rage: You cannot be charmed or frightened while raging."
+  ],
+  "Path of the Totem Warrior": [
+    "Spirit Seeker: You can cast Beast Sense and Speak with Animals as rituals.",
+    "Totem Spirit (Bear): While raging, you have resistance to all damage except psychic damage."
+  ]
+}

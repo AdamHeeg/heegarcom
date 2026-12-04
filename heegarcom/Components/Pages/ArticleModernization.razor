@@ -1,0 +1,90 @@
+@page "/writing/modernizing-without-a-rewrite"
+
+<PageTitle>Modernizing a Live Platform Without a Rewrite — Adam Heeg</PageTitle>
+<SeoMeta Title="Modernizing a Live Platform Without a Rewrite"
+         Description="How a healthcare platform moved from .NET 2 to .NET 10 over a decade, one piece at a time, without a rewrite or downtime."
+         Path="/writing/modernizing-without-a-rewrite"
+         Type="article" />
+
+<section class="mx-auto max-w-3xl px-6 pt-20 pb-6 sm:pt-24">
+    <p class="text-sm font-medium uppercase tracking-widest text-orange">Article</p>
+    <h1 class="mt-4 text-4xl font-bold tracking-tight text-navy">Modernizing a Live Platform Without a Rewrite</h1>
+    <div class="mt-6 h-1 w-16 rounded-full bg-orange"></div>
+    <p class="mt-8 text-lg leading-relaxed text-muted">
+        I have spent more than a decade on one healthcare platform. When I joined, its core ran on
+        .NET 2. Today it runs on .NET 10. There was never a big rewrite and never a planned outage.
+        This is how that kind of change actually happens.
+    </p>
+</section>
+
+<article class="mx-auto max-w-3xl px-6 pb-24">
+    <div class="space-y-4 text-lg leading-relaxed text-ink">
+        <h2 class="pt-6 text-2xl font-semibold text-navy">Why not just rewrite it?</h2>
+        <p>
+            A rewrite is tempting because the old code is hard to love. But a system that has run clinics for
+            years holds thousands of decisions nobody wrote down: the odd billing rule, the workaround for one
+            device, the field a report depends on. A rewrite has to rediscover all of them, and it delivers
+            nothing until it delivers everything. Clinics cannot pause while you catch up.
+        </p>
+        <p>
+            So the goal is different: keep shipping features every release while the foundation is replaced
+            underneath.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">Build the new beside the old</h2>
+        <p>
+            The new structure lives next to the legacy code, not inside it. It has clear layers (an API
+            contract, an application layer, a domain layer, and infrastructure), and the legacy paths stay
+            in place only for compatibility. Nothing new goes into them.
+        </p>
+        <p>
+            Where new code still needs something only the old code knows, it reaches it through a small
+            interface instead of calling the legacy classes directly. That keeps the dependency pointing one
+            way and makes the old piece easy to replace later.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">Port one call at a time, and finish it</h2>
+        <p>
+            Work moves over one feature at a time. The rule that matters most: a port is only done when the
+            old code path can be deleted. If the new endpoint still calls into the legacy logic, you have not
+            ported it. You have added a layer. Finishing each port is what keeps the old system shrinking
+            instead of growing a second skin.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">Respect clients you can't update</h2>
+        <p>
+            Phones do not update on your schedule, so a mobile app is often talking to a server older or
+            newer than the one it was built against. The API therefore only grows: new fields and new calls
+            are added, never renamed or removed in place. A real breaking change ships side by side as a new
+            version, and the old one is removed only after the minimum supported app version moves past it.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">Let the screen shape the API</h2>
+        <p>
+            Legacy screens often loaded every dropdown and option through one giant call, or made the client
+            ask for each list by an internal ID. The modern pattern is two calls per screen: a <em>Load</em> call
+            that returns everything the user picks from, and a <em>List</em> or <em>Get</em> call that returns
+            only the data for the filters they chose. Clients stay simple, and no client has to know the
+            database's internal identifiers.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">Write the rules down</h2>
+        <p>
+            Incremental modernization only works if every change moves in the same direction. We keep our
+            conventions in writing (naming, where validation lives, how data access works, what a finished port
+            looks like) so that every developer, and every AI assistant, follows the same playbook. Small,
+            reviewable changes against written rules beat one heroic branch every time.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">The payoff is boring, in a good way</h2>
+        <p>
+            Framework upgrades stopped being events. Each one is a normal release with normal testing. The
+            platform stays current, the clinics keep working, and the team spends its time on features instead
+            of on a rewrite that may never land.
+        </p>
+    </div>
+
+    <p class="mt-12 text-sm">
+        <a href="/projects" class="font-semibold text-orange hover:underline">&larr; All projects and articles</a>
+    </p>
+</article>

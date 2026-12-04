@@ -1,0 +1,77 @@
+@page "/writing/ai-in-clinical-documentation"
+
+<PageTitle>Putting AI Into Clinical Documentation — Adam Heeg</PageTitle>
+<SeoMeta Title="Putting AI Into Clinical Documentation"
+         Description="Lessons from shipping four versions of AI documentation in a live EMR: AI drafts, the clinician decides, and the data lands where the chart expects it."
+         Path="/writing/ai-in-clinical-documentation"
+         Type="article" />
+
+<section class="mx-auto max-w-3xl px-6 pt-20 pb-6 sm:pt-24">
+    <p class="text-sm font-medium uppercase tracking-widest text-orange">Article</p>
+    <h1 class="mt-4 text-4xl font-bold tracking-tight text-navy">Putting AI Into Clinical Documentation</h1>
+    <div class="mt-6 h-1 w-16 rounded-full bg-orange"></div>
+    <p class="mt-8 text-lg leading-relaxed text-muted">
+        We have shipped four versions of AI-assisted documentation in a live EMR. Each one taught us something,
+        and a few principles held up through all of them.
+    </p>
+</section>
+
+<article class="mx-auto max-w-3xl px-6 pb-24">
+    <div class="space-y-4 text-lg leading-relaxed text-ink">
+        <h2 class="pt-6 text-2xl font-semibold text-navy">AI drafts. The clinician decides.</h2>
+        <p>
+            Nothing the model writes becomes part of the medical record until a clinician has reviewed it.
+            The AI fills in a draft and the provider edits, accepts, or discards it. That one rule shapes the
+            whole design: the goal is to save the provider typing, not to take their judgment out of the loop.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">Land the output where the chart expects it</h2>
+        <p>
+            A block of generated text pasted into a note is easy to build and hard to use. It cannot be
+            searched, reported on, or billed from. The useful version maps each piece of output into the
+            structured fields the chart already has, such as complaint, history, exam, and plan. That mapping is
+            ordinary, deterministic code that we can test, not something left to the model.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">Check facts against published lists</h2>
+        <p>
+            Diagnosis codes and medications are not something a model should invent. In the most capable
+            version, suggested codes and medications are matched against the current published code sets and
+            drug lists before they reach the provider. If something doesn't match, it is flagged rather than
+            silently accepted. That is what makes the output safe to carry into billing and prescribing.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">Small specialists beat one big prompt</h2>
+        <p>
+            The first version embedded a vendor's tool in the chart. The second called a documentation API we
+            managed ourselves. The third split the work across specialized agents that run in order, each with
+            one job, such as summarizing the conversation, drafting the exam, or proposing the plan. Specialists
+            are easier to test and easier to improve one at a time, and a problem in one step doesn't spoil the
+            rest.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">Protect the patient's data</h2>
+        <p>
+            Only the information a step actually needs is sent to it. Patient details stay out of application
+            logs. Failures are logged with identifiers that point to a record without exposing what is in it.
+            These rules are cheap to follow from day one and very expensive to bolt on later.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">Ship it in tiers</h2>
+        <p>
+            Not every practice needs the same thing. A lighter, free tier gets AI into more hands, while a premium
+            tier adds the coding and medication matching that saves the most time. Building the pipeline in steps
+            made those tiers a matter of configuration instead of separate products.
+        </p>
+
+        <h2 class="pt-6 text-2xl font-semibold text-navy">What changed</h2>
+        <p>
+            Providers spend far less time typing and more time with patients, and every word in the chart is
+            still one they approved.
+        </p>
+    </div>
+
+    <p class="mt-12 text-sm">
+        <a href="/projects" class="font-semibold text-orange hover:underline">&larr; All projects and articles</a>
+    </p>
+</article>

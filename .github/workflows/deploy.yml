@@ -44,10 +44,38 @@ jobs:
       - name: Publish
         run: dotnet publish heegarcom/heegarcom.csproj -c Release -o publish
 
+      # SMTP settings for the DebtHelper form notifications (see SubmissionNotifier). Written into the
+      # published folder from secrets so they never live in the repo. With no SMTP_HOST secret the
+      # Host is empty and the site simply skips sending.
+      - name: Write SMTP settings
+        shell: pwsh
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+        run: |
+          $port = 587
+          if ($env:SMTP_PORT) { $port = [int]$env:SMTP_PORT }
+          $settings = @{
+            Smtp = @{
+              Host     = "$env:SMTP_HOST"
+              Port     = $port
+              UserName = "$env:SMTP_USERNAME"
+              Password = "$env:SMTP_PASSWORD"
+              From     = "$env:SMTP_FROM"
+            }
+          }
+          $settings | ConvertTo-Json -Depth 3 | Set-Content -Path publish/appsettings.Production.json -Encoding utf8
+
       # Deploy the published folder with Web Deploy directly, via cmd so the
       # -dest:...,... argument (commas + quotes) isn't mangled by PowerShell.
       # Secrets are passed as env vars and expanded by cmd. AppOffline releases
       # locked DLLs; allowUntrusted covers the shared-host certificate.
+      # The -skip rule stops sync from DELETING anything under Data\ on the server, so files the
+      # site creates at runtime (debthelper.db submissions, the leie.db exclusion cache) survive
+      # deploys. Files that ARE published there (terminology.db) are still added and updated.
       - name: Deploy via Web Deploy
         shell: cmd
         env:
@@ -62,3 +90,4 @@ jobs:
           -dest:contentPath="%MSDEPLOY_SITE%",ComputerName="%MSDEPLOY_URL%",UserName="%MSDEPLOY_USER%",Password="%MSDEPLOY_PASS%",AuthType="Basic"
           -allowUntrusted
           -enableRule:AppOffline
+          -skip:skipAction=Delete,objectName=filePath,absolutePath=\\Data\\

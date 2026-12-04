@@ -1,0 +1,17 @@
+{
+  "Way of the Open Hand": [
+    "Open Hand Technique: When you hit with Flurry of Blows, impose a rider effect (knock prone, push, or prevent reactions)."
+  ],
+  "Way of Shadow": [
+    "Shadow Arts: Spend ki to cast Darkness, Darkvision, Pass without Trace, or Silence."
+  ],
+  "Way of the Four Elements": [
+    "Disciple of the Elements: Learn elemental disciplines fueled by ki, including Elemental Attunement plus one additional discipline."
+  ],
+  "Way of the Kensai": [
+    "Path of the Kensei: Choose one melee and one ranged kensei weapon (each must lack heavy and special properties).",
+    "Agile Parry: If you make an unarmed strike as part of the Attack action while holding a kensei melee weapon, you gain +2 AC until your next turn.",
+    "Kensei's Shot: As a bonus action, your ranged kensei weapon attacks deal +1d4 damage until end of turn.",
+    "Way of the Brush: Gain proficiency with calligrapher's supplies."
+  ]
+}

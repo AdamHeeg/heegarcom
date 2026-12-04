@@ -154,14 +154,25 @@
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 
-  // Contact form: client-side validation only for now.
-  // NOTE (developer): wire the submit to a backend/CRM (e.g. /api/ubd-contact) before going live.
+  // Contact form: validated here, then POSTed to /api/contact, which emails the submission to Adam
+  // (the server applies the same honeypot + minimum fill time bot filters).
   var form = document.getElementById('ubdForm');
   if (!form) return;
   var success = document.getElementById('success');
+  var submitBtn = form.querySelector('button[type="submit"]');
+  var submitLabel = submitBtn.textContent;
+  var loadedAt = Date.now();
 
   function fieldOf(el) { return el.closest('.field'); }
   function isEmail(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
+  function val(id) { return document.getElementById(id).value.trim(); }
+
+  // The visible text of a dropdown's chosen option ("" when nothing is chosen), so the email reads naturally.
+  function selectedText(id) {
+    var el = document.getElementById(id);
+    if (!el.value) return '';
+    return el.options[el.selectedIndex].text;
+  }
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
@@ -190,10 +201,32 @@
       return;
     }
 
-    // TODO (developer): POST the collected fields to your intake API here.
-    form.style.display = 'none';
-    success.classList.add('show');
-    success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    var payload = {
+      form: 'UBD contact',
+      name: val('name'), email: val('email'), phone: val('phone'),
+      role: selectedText('role'), interest: selectedText('interest'), message: val('message'),
+      website: document.getElementById('website').value,
+      elapsedMs: Date.now() - loadedAt
+    };
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending…';
+
+    fetch('/api/contact', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    })
+      .then(function (r) {
+        if (!r.ok) throw new Error('Request failed: ' + r.status);
+        form.style.display = 'none';
+        success.classList.add('show');
+        success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      })
+      .catch(function () {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Couldn’t send, please try again';
+      });
   });
 
   // Clear the invalid state as the visitor fixes a field.

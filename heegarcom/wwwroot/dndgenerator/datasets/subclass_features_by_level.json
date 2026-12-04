@@ -1,0 +1,700 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "3": [
+        "Frenzy: While raging, you can make a single melee weapon attack as a bonus action on each of your turns after this one.",
+        "Mindless Rage: You cannot be charmed or frightened while raging."
+      ],
+      "6": [
+        "Path of the Berserker: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Path of the Berserker: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Path of the Totem Warrior": {
+      "3": [
+        "Spirit Seeker: You can cast Beast Sense and Speak with Animals as rituals.",
+        "Totem Spirit (Bear): While raging, you have resistance to all damage except psychic damage."
+      ],
+      "6": [
+        "Path of the Totem Warrior: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Path of the Totem Warrior: Your subclass techniques improve for higher-tier play."
+      ]
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "3": [
+        "Bonus Proficiencies: You gain proficiency with three skills of your choice.",
+        "Cutting Words: Use your reaction and a Bardic Inspiration die to reduce an enemy's attack roll, ability check, or damage roll."
+      ],
+      "6": [
+        "College of Lore: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "College of Lore: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "College of Valor": {
+      "3": [
+        "Bonus Proficiencies: You gain proficiency with medium armor, shields, and martial weapons.",
+        "Combat Inspiration: Bardic Inspiration can be added to weapon damage, or used to increase AC against an attack."
+      ],
+      "6": [
+        "College of Valor: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "College of Valor: Your subclass techniques improve for higher-tier play."
+      ]
+    }
+  },
+  "Cleric": {
+    "Knowledge Domain": {
+      "3": [
+        "Blessings of Knowledge: Learn two languages and gain proficiency in two from Arcana, History, Nature, or Religion; your proficiency is doubled for those skills.",
+        "Channel Divinity (Knowledge of the Ages): Gain proficiency in any skill or tool for 10 minutes."
+      ],
+      "6": [
+        "Knowledge Domain: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Knowledge Domain: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Life Domain": {
+      "3": [
+        "Bonus Proficiency: Heavy armor.",
+        "Disciple of Life: Healing spells restore extra HP equal to 2 + the spell's level."
+      ],
+      "6": [
+        "Life Domain: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Life Domain: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Light Domain": {
+      "3": [
+        "Bonus Cantrip: You learn the Light cantrip.",
+        "Warding Flare: Use your reaction to impose disadvantage on an attacker you can see."
+      ],
+      "6": [
+        "Light Domain: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Light Domain: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Nature Domain": {
+      "3": [
+        "Acolyte of Nature: Gain one druid cantrip and proficiency in one of Animal Handling, Nature, or Survival.",
+        "Bonus Proficiency: Heavy armor."
+      ],
+      "6": [
+        "Nature Domain: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Nature Domain: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Tempest Domain": {
+      "3": [
+        "Bonus Proficiencies: Martial weapons and heavy armor.",
+        "Wrath of the Storm: Use your reaction to deal lightning or thunder damage to a creature that hits you in melee."
+      ],
+      "6": [
+        "Tempest Domain: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Tempest Domain: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Trickery Domain": {
+      "3": [
+        "Blessing of the Trickster: Grant advantage on Stealth checks to a creature for 1 hour.",
+        "Domain Spells: Trickery domain spells are always prepared."
+      ],
+      "6": [
+        "Trickery Domain: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Trickery Domain: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "War Domain": {
+      "3": [
+        "Bonus Proficiencies: Martial weapons and heavy armor.",
+        "War Priest: Make one weapon attack as a bonus action a number of times per long rest equal to your Wisdom modifier."
+      ],
+      "6": [
+        "War Domain: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "War Domain: Your subclass techniques improve for higher-tier play."
+      ]
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "3": [
+        "Bonus Cantrip: You learn one additional druid cantrip.",
+        "Natural Recovery: During a short rest, recover expended spell slots (up to half your druid level, rounded up)."
+      ],
+      "6": [
+        "Circle of the Land: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Circle of the Land: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Circle of the Moon": {
+      "3": [
+        "Combat Wild Shape: Use Wild Shape as a bonus action and expend spell slots to heal while transformed.",
+        "Circle Forms: You can transform into beasts up to CR 1 (with normal wild shape movement limits)."
+      ],
+      "6": [
+        "Circle of the Moon: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Circle of the Moon: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Circle of Wildfire": {
+      "3": [
+        "Circle Spells: You always have Burning Hands and Cure Wounds prepared.",
+        "Summon Wildfire Spirit: Expend a use of Wild Shape to summon your wildfire spirit companion."
+      ],
+      "6": [
+        "Circle of Wildfire: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Circle of Wildfire: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Circle of the Shepherd": {
+      "3": [
+        "Speech of the Woods: You can speak with beasts and many fey, and they can understand you.",
+        "Spirit Totem: As a bonus action, summon a spirit aura (Bear, Hawk, or Unicorn) that grants support effects to allies."
+      ],
+      "6": [
+        "Circle of the Shepherd: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Circle of the Shepherd: Your subclass techniques improve for higher-tier play."
+      ]
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "3": [
+        "Improved Critical: Your weapon attacks score a critical hit on a roll of 19 or 20."
+      ],
+      "6": [
+        "Champion: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Champion: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Battle Master": {
+      "3": [
+        "Combat Superiority: You gain four superiority dice (d8) and three maneuvers.",
+        "Student of War: Gain proficiency with one type of artisan's tools."
+      ],
+      "6": [
+        "Battle Master: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Battle Master: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Eldritch Knight": {
+      "3": [
+        "Spellcasting: You learn wizard spells and use Intelligence as your spellcasting ability.",
+        "Weapon Bond: Bond with up to two weapons; you can summon a bonded weapon to your hand."
+      ],
+      "6": [
+        "Eldritch Knight: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Eldritch Knight: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Cavalier": {
+      "3": [
+        "Bonus Proficiency: Gain proficiency in one of Animal Handling, History, Insight, Performance, or Persuasion, or learn one language if already proficient in all.",
+        "Born to the Saddle: You have advantage on saves to avoid falling off your mount and can mount or dismount using only 5 feet of movement.",
+        "Unwavering Mark: When you hit a creature with a melee weapon attack, you can mark it to hinder attacks against your allies."
+      ],
+      "6": [
+        "Cavalier: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Cavalier: Your subclass techniques improve for higher-tier play."
+      ]
+    }
+  },
+  "Monk": {
+    "Way of the Open Hand": {
+      "3": [
+        "Open Hand Technique: When you hit with Flurry of Blows, impose a rider effect (knock prone, push, or prevent reactions)."
+      ],
+      "6": [
+        "Way of the Open Hand: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Way of the Open Hand: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Way of Shadow": {
+      "3": [
+        "Shadow Arts: Spend ki to cast Darkness, Darkvision, Pass without Trace, or Silence."
+      ],
+      "6": [
+        "Way of Shadow: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Way of Shadow: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Way of the Four Elements": {
+      "3": [
+        "Disciple of the Elements: Learn elemental disciplines fueled by ki, including Elemental Attunement plus one additional discipline."
+      ],
+      "6": [
+        "Way of the Four Elements: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Way of the Four Elements: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Way of the Kensai": {
+      "3": [
+        "Path of the Kensei: Choose one melee and one ranged kensei weapon (each must lack heavy and special properties).",
+        "Agile Parry: If you make an unarmed strike as part of the Attack action while holding a kensei melee weapon, you gain +2 AC until your next turn.",
+        "Kensei's Shot: As a bonus action, your ranged kensei weapon attacks deal +1d4 damage until end of turn.",
+        "Way of the Brush: Gain proficiency with calligrapher's supplies."
+      ],
+      "6": [
+        "Way of the Kensai: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Way of the Kensai: Your subclass techniques improve for higher-tier play."
+      ]
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "3": [
+        "Channel Divinity (Sacred Weapon): Add your Charisma modifier to attack rolls with one weapon for 1 minute.",
+        "Channel Divinity (Turn the Unholy): Fiends and undead make a Wisdom save or are turned."
+      ],
+      "6": [
+        "Oath of Devotion: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Oath of Devotion: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Oath of the Ancients": {
+      "3": [
+        "Channel Divinity (Nature's Wrath): Restrain a nearby creature with spectral vines.",
+        "Channel Divinity (Turn the Faithless): Turn fey and fiends."
+      ],
+      "6": [
+        "Oath of the Ancients: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Oath of the Ancients: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Oath of Vengeance": {
+      "3": [
+        "Channel Divinity (Abjure Enemy): Frighten and hinder a creature.",
+        "Channel Divinity (Vow of Enmity): Gain advantage on attack rolls against one creature for 1 minute."
+      ],
+      "6": [
+        "Oath of Vengeance: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Oath of Vengeance: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Oath of Conquest": {
+      "3": [
+        "Channel Divinity (Conquering Presence): Force nearby creatures to make Wisdom saves or become frightened.",
+        "Channel Divinity (Guided Strike): Add +10 to an attack roll after seeing the roll.",
+        "Oath Spells: Armor of Agathys and Command are always prepared."
+      ],
+      "6": [
+        "Oath of Conquest: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Oath of Conquest: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Oath of Watchers": {
+      "3": [
+        "Channel Divinity (Watcher's Will): You and nearby allies gain advantage on Intelligence, Wisdom, and Charisma saves for 1 minute.",
+        "Channel Divinity (Abjure the Extraplanar): Turn aberrations, celestials, elementals, fey, and fiends.",
+        "Oath Spells: Alarm and Detect Magic are always prepared."
+      ],
+      "6": [
+        "Oath of Watchers: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Oath of Watchers: Your subclass techniques improve for higher-tier play."
+      ]
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "3": [
+        "Hunter's Prey: Choose one: Colossus Slayer, Giant Killer, or Horde Breaker."
+      ],
+      "6": [
+        "Hunter: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Hunter: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Beast Master": {
+      "3": [
+        "Ranger's Companion: You gain a beast companion that acts on your turn and obeys your commands."
+      ],
+      "6": [
+        "Beast Master: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Beast Master: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Fey Wanderer": {
+      "3": [
+        "Dreadful Strikes: Once per turn, one weapon hit deals extra psychic damage.",
+        "Otherworldly Glamour: Gain a Wisdom-based bonus to Charisma checks and proficiency in one social skill.",
+        "Fey Wanderer Magic: Charm Person is always prepared."
+      ],
+      "6": [
+        "Fey Wanderer: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Fey Wanderer: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Horizon Walker": {
+      "3": [
+        "Detect Portal: Sense planar portals within 1 mile (or 6 miles in favored terrain).",
+        "Planar Warrior: As a bonus action, convert one hit's damage to force and add extra force damage.",
+        "Horizon Walker Magic: Protection from Evil and Good is always prepared."
+      ],
+      "6": [
+        "Horizon Walker: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Horizon Walker: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Drake Warden": {
+      "3": [
+        "Draconic Gift: Learn Draconic or another language and gain Thaumaturgy cantrip-like draconic presence utility.",
+        "Drake Companion: Summon a drake companion that scales with your proficiency bonus and obeys your commands."
+      ],
+      "6": [
+        "Drake Warden: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Drake Warden: Your subclass techniques improve for higher-tier play."
+      ]
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "3": [
+        "Fast Hands: Use Cunning Action for Sleight of Hand, thieves' tools, or Use an Object.",
+        "Second-Story Work: Climbing is faster and your running jump distance increases."
+      ],
+      "6": [
+        "Thief: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Thief: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Assassin": {
+      "3": [
+        "Bonus Proficiencies: Disguise kit and poisoner's kit.",
+        "Assassinate: Advantage against creatures that haven't acted; hits on surprised creatures are critical hits."
+      ],
+      "6": [
+        "Assassin: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Assassin: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Arcane Trickster": {
+      "3": [
+        "Spellcasting: Learn wizard spells (enchantment/illusion focus) using Intelligence.",
+        "Mage Hand Legerdemain: Your Mage Hand gains improved control for roguish utility."
+      ],
+      "6": [
+        "Arcane Trickster: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Arcane Trickster: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Scout": {
+      "3": [
+        "Skirmisher: When an enemy ends its turn near you, use your reaction to move up to half your speed without provoking from that creature.",
+        "Survivalist: Gain proficiency and expertise in Nature and Survival."
+      ],
+      "6": [
+        "Scout: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Scout: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Swashbuckler": {
+      "3": [
+        "Fancy Footwork: A creature you attack in melee can't make opportunity attacks against you for the rest of your turn.",
+        "Rakish Audacity: Add Charisma modifier to initiative and enable Sneak Attack in one-on-one melee when no allies are adjacent."
+      ],
+      "6": [
+        "Swashbuckler: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Swashbuckler: Your subclass techniques improve for higher-tier play."
+      ]
+    }
+  },
+  "Sorcerer": {
+    "Draconic Bloodline": {
+      "3": [
+        "Dragon Ancestor: Choose a draconic ancestry and its associated damage type.",
+        "Draconic Resilience: Base AC 13 + Dex modifier when not armored, and HP maximum increases by 1 per sorcerer level."
+      ],
+      "6": [
+        "Draconic Bloodline: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Draconic Bloodline: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Wild Magic": {
+      "3": [
+        "Wild Magic Surge: The DM can call for a surge roll after leveled sorcerer spells.",
+        "Tides of Chaos: Gain advantage on one roll; can be refreshed via Wild Magic Surge."
+      ],
+      "6": [
+        "Wild Magic: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Wild Magic: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Shadow Magic": {
+      "3": [
+        "Eyes of the Dark: Gain darkvision and learn the Darkness spell through your shadow origin.",
+        "Strength of the Grave: Chance to drop to 1 HP instead of 0 when reduced by damage."
+      ],
+      "6": [
+        "Shadow Magic: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Shadow Magic: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Aberrant Mind": {
+      "3": [
+        "Psionic Spells: You gain additional always-known spells tied to your aberrant origin.",
+        "Telepathic Speech: Form a telepathic link with a creature you can see within range."
+      ],
+      "6": [
+        "Aberrant Mind: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Aberrant Mind: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Storm Sorcery": {
+      "3": [
+        "Wind Speaker: You can speak, read, and write Primordial.",
+        "Tempestuous Magic: After casting a leveled spell, you can fly briefly without provoking opportunity attacks."
+      ],
+      "6": [
+        "Storm Sorcery: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Storm Sorcery: Your subclass techniques improve for higher-tier play."
+      ]
+    }
+  },
+  "Warlock": {
+    "The Archfey": {
+      "3": [
+        "Fey Presence: As an action, charm or frighten creatures in a 10-foot cube from you until end of your next turn."
+      ],
+      "6": [
+        "The Archfey: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "The Archfey: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "The Fiend": {
+      "3": [
+        "Dark One's Blessing: Gain temporary hit points when you reduce a hostile creature to 0 HP."
+      ],
+      "6": [
+        "The Fiend: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "The Fiend: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "The Great Old One": {
+      "3": [
+        "Awakened Mind: Communicate telepathically with creatures you can see within 30 feet."
+      ],
+      "6": [
+        "The Great Old One: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "The Great Old One: Your subclass techniques improve for higher-tier play."
+      ]
+    }
+  },
+  "Wizard": {
+    "School of Abjuration": {
+      "3": [
+        "Arcane Ward: Casting an abjuration spell creates a ward that absorbs damage."
+      ],
+      "6": [
+        "School of Abjuration: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "School of Abjuration: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "School of Conjuration": {
+      "3": [
+        "Minor Conjuration: Conjure a small nonmagical object in your hand or on the ground."
+      ],
+      "6": [
+        "School of Conjuration: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "School of Conjuration: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "School of Divination": {
+      "3": [
+        "Portent: Roll two d20s after a long rest and replace attack/save/check rolls with those foretelling rolls."
+      ],
+      "6": [
+        "School of Divination: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "School of Divination: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "School of Enchantment": {
+      "3": [
+        "Hypnotic Gaze: Charm and incapacitate a nearby creature that fails a Wisdom save."
+      ],
+      "6": [
+        "School of Enchantment: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "School of Enchantment: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "School of Evocation": {
+      "3": [
+        "Sculpt Spells: Protect allies from your evocation area spells."
+      ],
+      "6": [
+        "School of Evocation: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "School of Evocation: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "School of Illusion": {
+      "3": [
+        "Improved Minor Illusion: Learn Minor Illusion (if needed) and create sound and image together."
+      ],
+      "6": [
+        "School of Illusion: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "School of Illusion: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "School of Necromancy": {
+      "3": [
+        "Grim Harvest: Once per turn, killing with a spell restores hit points."
+      ],
+      "6": [
+        "School of Necromancy: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "School of Necromancy: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "School of Transmutation": {
+      "3": [
+        "Minor Alchemy: Temporarily transform one nonmagical material into another."
+      ],
+      "6": [
+        "School of Transmutation: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "School of Transmutation: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Order of Scribes": {
+      "3": [
+        "Wizardly Quill: Magically create a quill for swift, flexible spellbook writing.",
+        "Awakened Spellbook: Your spellbook gains arcane awareness and lets you adapt spell damage types in specific ways."
+      ],
+      "6": [
+        "Order of Scribes: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Order of Scribes: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "War Magic": {
+      "3": [
+        "Arcane Deflection: React to gain +2 AC or +4 to a saving throw after a failed roll.",
+        "Tactical Wit: Add your Intelligence modifier to initiative."
+      ],
+      "6": [
+        "War Magic: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "War Magic: Your subclass techniques improve for higher-tier play."
+      ]
+    },
+    "Bladesinger": {
+      "3": [
+        "Training in War and Song: Gain light armor proficiency, one one-handed melee weapon proficiency, and Performance proficiency.",
+        "Bladesong: As a bonus action, activate Bladesong for boosts to AC, speed, Acrobatics, and concentration saves."
+      ],
+      "6": [
+        "Bladesinger: Gain your mid-tier subclass feature."
+      ],
+      "9": [
+        "Bladesinger: Your subclass techniques improve for higher-tier play."
+      ]
+    }
+  }
+}

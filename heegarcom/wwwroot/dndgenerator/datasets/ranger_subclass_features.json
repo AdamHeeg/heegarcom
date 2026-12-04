@@ -1,0 +1,22 @@
+{
+  "Hunter": [
+    "Hunter's Prey: Choose one: Colossus Slayer, Giant Killer, or Horde Breaker."
+  ],
+  "Beast Master": [
+    "Ranger's Companion: You gain a beast companion that acts on your turn and obeys your commands."
+  ],
+  "Fey Wanderer": [
+    "Dreadful Strikes: Once per turn, one weapon hit deals extra psychic damage.",
+    "Otherworldly Glamour: Gain a Wisdom-based bonus to Charisma checks and proficiency in one social skill.",
+    "Fey Wanderer Magic: Charm Person is always prepared."
+  ],
+  "Horizon Walker": [
+    "Detect Portal: Sense planar portals within 1 mile (or 6 miles in favored terrain).",
+    "Planar Warrior: As a bonus action, convert one hit's damage to force and add extra force damage.",
+    "Horizon Walker Magic: Protection from Evil and Good is always prepared."
+  ],
+  "Drake Warden": [
+    "Draconic Gift: Learn Draconic or another language and gain Thaumaturgy cantrip-like draconic presence utility.",
+    "Drake Companion: Summon a drake companion that scales with your proficiency bonus and obeys your commands."
+  ]
+}

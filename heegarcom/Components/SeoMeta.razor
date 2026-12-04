@@ -1,0 +1,27 @@
+@* Search and link-preview tags for one page: the meta description plus the Open Graph / Twitter card
+   tags that LinkedIn, Slack, texts, etc. read to build a preview. Every page shares the one preview image. *@
+<HeadContent>
+    <meta name="description" content="@Description" />
+    <link rel="canonical" href="@PageUrl" />
+    <meta property="og:type" content="@Type" />
+    <meta property="og:site_name" content="Adam Heeg" />
+    <meta property="og:title" content="@Title" />
+    <meta property="og:description" content="@Description" />
+    <meta property="og:url" content="@PageUrl" />
+    <meta property="og:image" content="@ImageUrl" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+</HeadContent>
+
+@code {
+    private const string SiteUrl = "https://heegar.com";
+    private const string ImageUrl = SiteUrl + "/img/og-image.png";
+
+    [Parameter, EditorRequired] public string Title { get; set; } = default!;
+    [Parameter, EditorRequired] public string Description { get; set; } = default!;
+    [Parameter, EditorRequired] public string Path { get; set; } = default!;   // e.g. "/resume"
+    [Parameter] public string Type { get; set; } = "website";                 // "article" for write-ups
+
+    private string PageUrl => SiteUrl + Path;
+}
